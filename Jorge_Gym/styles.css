@@ -1,0 +1,586 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif; /*"Brush Script MT"*/
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-image: url('IMAGENES/Fondo8.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #333;
+}
+#Contac{
+    font-family: Arial, sans-serif; /*"Brush Script MT"*/
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-image: url('IMAGENES/Fondo14.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #333;
+}
+.caja1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center; /* acomoda verticalmente en el centrpo */
+    justify-items: center; /* acomoda los cubos orizontalmente */
+    gap: 20px;
+    text-align: center;
+    background-color: #000000;
+    color: #9e9b9b;
+    padding: 20px;
+    height: 250px;
+}
+
+.caja2 {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    gap: 20px; 
+    text-align: center;
+    background-color: #000;
+    color: #9e9b9b;
+    padding: 20px;
+    height: 500px;
+  }
+
+ 
+  .carac {
+    
+    padding: 20px;
+    height: auto;
+    background: #1a1a1a;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  }
+  .caj {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center; /* acomoda verticalmente en el centrpo */
+    justify-items: center;
+    gap: 40px;
+    text-align: center;
+    background-image: url(IMAGENES/Fondo14.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #333;
+    padding: 100px 0; /*  arriba y abaj*/
+
+    background-color: rgba(0, 0, 0, 0.5); /* Capa semitransparente */
+    background-blend-mode: overlay;
+}
+.car, .car1 {
+    padding: 20px;
+    height: auto;
+    background: #1a1a1a;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  }
+  
+  .car:first-of-type, .car1:nth-of-type(2) {
+    background: transparent;
+    box-shadow: none;
+  }
+  
+
+  .circle {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 25px;
+    background: red;
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 150px;
+    border-radius: 50%;
+    border: 5px solid white;
+    overflow: hidden; /* Para limitar la imagen al circulo y no se salha*/
+  }
+  .circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /*recortar la imagen para que quede bien en el circulo */
+  }
+  h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color:#FFFFFF;
+  }
+  
+  p {
+    font-size: 14px;
+    color: #ffffff;
+  }
+  .p1 {
+    font-size: 14px;
+    color: #ffffff;
+  }
+  .p2 {
+    font-size: 14px;
+    color: #ffffff;
+    text-align: center;
+    margin: 50px;
+    /*font-family: 'Lora', serif;*/
+    font-size: 15px; 
+  }
+.Logo {
+    display: block;
+    margin:  auto;
+    width: 200px;
+    height: auto;
+    
+    /*transform: translateX(-.3cm);*/
+}
+
+.cubo1 {
+    display: flex;
+    align-items: flex-start; 
+    max-width: 1100px;
+    gap: 20px; 
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;    
+    background-color: #333333;
+    border: 2px solid #d90203; 
+    padding: 10px;         
+    box-shadow: 
+           inset 0 0 8px 3px rgba(217, 2, 3, 0.6),
+            0 0 15px 5px rgba(217, 2, 3, 0.6);  
+}
+
+
+.cubo2 {
+    display: flex;
+    align-items: flex-start; 
+    max-width: 900px;
+    gap: 20px; 
+    margin-top: 20px;
+    margin-left: 0; /* QUITA EL MARGEN IZQIUERDO */
+    background-color: #333333;
+    border-radius: 15px;
+    border: 2px solid #d90203;
+    padding: 10px;    
+    box-shadow: inset 0 0 8px 3px rgba(217, 2, 3, 0.6),
+                0 0 15px 5px rgba(217, 2, 3, 0.6);   
+}
+
+.cubo3 {
+    display: flex;
+    align-items: flex-start; 
+    max-width: 900px;
+    gap: 20px; 
+    margin-top: 20px;
+    margin-left: auto; /* MUEVE EL ELEMENTO HCAIA LA DERECHA */
+    margin-right: 0; /* ALINEA LAS COSAS A LA DERECHA */
+    background-color: #333333;
+    border-radius: 15px;
+    border: 2px solid #d90203;
+    padding: 10px;    
+    box-shadow: inset 0 0 8px 3px rgba(217, 2, 3, 0.6),
+                0 0 15px 5px rgba(217, 2, 3, 0.6);   
+}
+
+.Despeq{
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #f5f5f5;
+    margin: 1;
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+
+
+.Img2 {
+    width: 550px;
+    height: auto; 
+    color: #fff;
+    transform: scale(1.05); /* Efecto de agrandamiento */
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.7);
+
+}
+.Img3 {
+    width: 550px;
+    height: auto; 
+    border-radius: 8px; 
+    border: #f5f5f5 15px outset;
+
+}
+.Img4 {
+    width: 550px;
+    height: auto; 
+    border-radius: 8px; 
+    border: #f5f5f5 15px outset;
+
+}
+.Img5 {
+    width: 1700px;
+    height: auto; 
+    border-radius: 8px; 
+    margin: 0px; 
+    width: 300px; 
+    height: auto; 
+    border: #f5f5f5 15px outset;
+}
+.Img6 {
+    width: 1700px;
+    height: auto; 
+    border-radius: 8px; 
+    margin: 0px; 
+    width: 300px; 
+    height: auto; 
+    border: #f5f5f5 15px outset;
+}
+.Img7 {
+    width: 1700px;
+    height: auto; 
+    border-radius: 8px; 
+    margin: 0px; 
+    width: 300px; 
+    height: auto; 
+    border: #f5f5f5 15px outset;
+}
+
+.Img8 {
+    width: 300px; 
+    height: auto; 
+    border-radius: 4px; 
+    margin: 0px; 
+    border: 10px outset #f5f5f5; 
+}
+
+
+.texto2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #f5f5f5;
+    margin-left: 0cm;
+    text-align: center;
+    text-shadow: 0px 4px 6px #d90203;
+}
+
+
+.texto1 {
+    font-family: 'Lora', serif;
+    font-size: 20px; 
+    line-height: 1.5; 
+    color: #ffffff; 
+    text-align: center;
+}
+
+.textocubo4 { 
+    font-family: Arial, sans-serif; 
+    font-size: 16px; 
+    line-height: 1.5; 
+    color: #ffffff; 
+    text-align: center;
+}
+
+.textocubo5 { 
+    font-family: Arial, sans-serif; 
+    font-size: 16px; 
+    line-height: 1.5; 
+    color: #ffffff; 
+    text-align: center;
+}
+.tituloservicios{
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #d90203;
+    margin-left: 0cm;
+    text-align: center;
+}
+
+header {
+    background: #000000;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: 0 center;
+    
+}
+
+.texto{
+    font-family: Brush Script;
+    font-size: 35px;      /*         sirve pra cambiar tamaño del texto*/
+    background: #d90203;
+    color: #ffffff;
+    text-align: center;
+    width: 500px;    /*    ancho del fonso    */
+    margin: 0 auto;      /* centar el fondo del texto */
+    border-radius: 8px;
+}
+.cuboIns {
+    padding: 60px 0;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+}
+.base{
+    background: #000000;
+}
+section {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.cont{
+    width: 24%;
+    margin-bottom: 10px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, .5);
+}
+.galeria{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    transition: transform 0.3s ease;
+    
+}
+.imagen {
+    width: 100%;
+    transition: transform 0.3s ease; 
+}
+.descripcion {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 5px;
+    display: none;
+    font-size: 14px;
+}
+.cont:hover .imagen {
+    transform: scale(1.2); /* Sirve para agrandar la imagen cuando se sleccione*/
+}
+
+.cont:hover .descripcion {
+    display: block;   /*   Sirve para ver una pqueña descripcion */
+}
+.cont > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.hover-galeria{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    transform: scale(0);
+    background: hsla(273,91%,27%, 0.7);
+    transition: transform .5s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.cuboSer{
+    background: #2b2a2a;
+    padding-bottom: 1px;
+}
+.contSer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.conte{
+    width: 28%;
+    text-align: center;
+}
+.conte img {
+    width: 246px;  
+    height: auto;
+    object-fit: contain;
+}
+.texIns {
+    font-family: 'open sans';
+    font-size: 40px;
+    color: #cacaca;
+    margin-left: 0cm;
+    text-align: center;
+    text-shadow: 0px 4px 6px #727272;
+}
+
+.boton {
+    font-family:  'open sans';
+    font-weight: 400;
+    color: #fff;
+    background-color: #000;
+    font-size: 30px;  
+    text-align: center;
+    width: 300px;
+    padding: 12px 20px; /* Mejor espaciado interno */
+    margin: 0 auto;
+    border-radius: 12px; /* Bordes más suaves */
+    border: 2px solid #d90203;
+    box-shadow: 0 5px 15px rgba(217, 2, 3, 0.5); /* Sombras más sutiles */
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    float: right;
+    margin-right: 3cm;
+}
+
+.boton:hover {
+    background-color: #d90203; /* Cambio de color al pasar el mouse */
+    color: #fff;
+    transform: scale(1.05); /* Efecto de agrandamiento */
+    box-shadow: 0 8px 20px rgba(217, 2, 3, 0.7);
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+
+nav ul {
+    background: #444;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    
+
+}
+
+nav ul li {
+    margin: 0;
+    
+}
+
+nav ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: block;
+    
+}
+
+nav ul li a:hover {
+    background: #555;
+    
+}
+h2{
+    color: #FFFFFF;
+}
+.conta{
+    text-align: center;
+    padding-top: 0%;
+    padding-left: 5%;
+    padding-right: 5%;
+
+}
+.cuboC {
+    display: flex;
+    align-items: center; /* Centar vertical */
+    justify-content: center; /*  horizontal */
+    background: rgb(0, 0, 0);
+    width: 100%; /*    ancho */
+    height: 100px;
+}
+
+.cajaConta {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center; /* acomoda verticalmente en el centrpo */
+    justify-items: center; /* acomoda los cubos orizontalmente */
+    gap: 20px;
+    text-align: center;
+    background-color: #242424;
+    color: #9e9b9b;
+    padding: 20px;
+    height: 250px;
+}
+
+.caracConta{
+    color: #FFFFFF;
+}
+.Horario{
+    color: #FFFFFF;
+    text-align: center;
+    font-weight: bold;
+}
+.Hora{
+    color: #727272;
+    text-align: center;
+}
+main {
+    padding: 0;
+}
+.LogoBerserker{
+    width: 200px; 
+    max-width: 500px; 
+    height: auto;
+}
+h1{
+    font-weight: 900;
+}
+.cajaConta2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center; /* acomoda verticalmente en el centrpo */
+    justify-items: center; /* acomoda los cubos orizontalmente */
+    gap: 20px;
+    text-align: center;
+    background-color: #000000;
+    padding: 20px;
+    height: 250px;
+}
+/*
+.c1{
+    background-color: red;
+    width: 100%;
+    height: auto;
+}
+.c2{
+    background-color: greenyellow;
+    width: 100%;
+    height: auto;
+}
+.c3{
+    background-color: yellow;
+    width: 100%;
+    height: auto;
+}*/
+.Imgcontacto{
+    width: 100px;
+    height: auto;
+}
+.cajaConta3 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center; /* acomoda verticalmente en el centrpo */
+    justify-items: center; /* acomoda los cubos orizontalmente */
+    gap: 0px;
+    text-align: center;
+    background-color: #000000;
+    padding: 20px;
+    height: 250px;
+}
+section {
+    margin-bottom: 2rem;
+}
+
+footer {
+    font-size: 1rem;
+    text-align: center;
+    padding: 1rem;
+    background: #2d2e2e;
+    color: #FFFFFF;
+}
+
